@@ -17,6 +17,7 @@ class Solution {
                       char ch1 = s.charAt(left);
                freq[ch1-'A']--;
                       left++;
+                      maxfrequency = 0;
                 for(int i=0;i<26;i++)
                 {
                       maxfrequency=Math.max(maxfrequency,freq[i]);
